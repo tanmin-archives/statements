@@ -1,6 +1,6 @@
 # 【大会直前】食事はかぼちゃと鶏むね肉 ! ? 減量期のフル食を紹介します【BEST BODY JAPAN】
 
-- 公開日: 2026-12-04
+- 公開日: 2026-11-20
 - 動画: https://www.youtube.com/watch?v=yaWgi0RISEQ
 - 引用: 1 件（原文照合済み）
 
