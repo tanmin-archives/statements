@@ -4,6 +4,8 @@
 - 動画: https://www.youtube.com/watch?v=2lPmbetHGoI
 - 引用: 2 件（原文照合済み）
 
+- 文字起こし全文（LLM整形）: [2026-12-04_2lPmbetHGoI.full.md](2026-12-04_2lPmbetHGoI.full.md)
+
 ## 他者への攻撃・矛盾
 
 ### [0:00:06](https://www.youtube.com/watch?v=2lPmbetHGoI&t=6s)（要確認）

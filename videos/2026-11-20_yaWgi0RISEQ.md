@@ -4,6 +4,8 @@
 - 動画: https://www.youtube.com/watch?v=yaWgi0RISEQ
 - 引用: 1 件（原文照合済み）
 
+- 文字起こし全文（LLM整形）: [2026-11-20_yaWgi0RISEQ.full.md](2026-11-20_yaWgi0RISEQ.full.md)
+
 ## 健康・睡眠の主張
 
 ### [0:18:34](https://www.youtube.com/watch?v=yaWgi0RISEQ&t=1114s)
